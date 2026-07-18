@@ -8,31 +8,32 @@ import ConnectFour from "./ConnectFour";
 
 const GeneralPage = () => {
   return (
-    <Router>
+    <Router future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
       <header>
-        <h1 class="animate-charcter">GAMES HUB</h1>
+        <h1 className="animate-charcter">GAMES HUB</h1>
       </header>
       <nav>
-        <ul class="all_links">
+        <ul className="all_links">
           <li>
-            <Link id="tictactoe" class="one_link" to="/tictactoe"></Link>
+            <Link id="tictactoe" className="one_link" to="/tictactoe"></Link>
           </li>
           <li>
             <Link
               id="rockpaperscissors"
-              class="one_link"
+              className="one_link"
               to="/rockpaperscissors"
             ></Link>
           </li>
           <li>
-            <Link id="hangman" class="one_link" to="/hangman"></Link>
+            <Link id="hangman" className="one_link" to="/hangman"></Link>
           </li>
           <li>
-            <Link id="connectfour" class="one_link" to="/connectfour"></Link>
+            <Link id="connectfour" className="one_link" to="/connectfour"></Link>
           </li>
         </ul>
       </nav>
       <Routes>
+        <Route exact path="/" element={<TicTacToe />}></Route>
         <Route exact path="/tictactoe" element={<TicTacToe />}></Route>
         <Route
           exact

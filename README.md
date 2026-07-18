@@ -1,29 +1,59 @@
+<div align="center">
 
+# Small Game Hub
 
+### Four familiar games, one playful React interface
 
-<h4 align="center"> A Game Hub built with React & CSS <a href="http://smallgamehub.netlify.app" target="_blank">Small Game HUB</a>.</h4>
+[**Play the live demo →**](https://smallgamehub.netlify.app)
 
-<p align="center">
-  <a href="#key-features">Key Features</a> •
-  <a href="#how-to-use">How To Use</a> •
-</p>
+</div>
 
-<img width="1394" alt="Screenshot 2023-03-03 at 14 36 23" src="https://user-images.githubusercontent.com/119132789/222811162-6e55b7c1-be9b-4ae4-bc48-f95dfe08d03a.png">
+![Small Game Hub home screen](https://user-images.githubusercontent.com/119132789/222811162-6e55b7c1-be9b-4ae4-bc48-f95dfe08d03a.png)
 
+## Games
 
-<img width="1394" alt="Screenshot" src="https://user-images.githubusercontent.com/119132789/222811070-687b042b-ccda-4ee8-9087-db5a860f57a6.png">
+- Tic-tac-toe with turn and winner calculation.
+- Rock paper scissors against a randomized computer choice.
+- Hangman with letter selection and win/loss state.
+- Connect Four with board updates and winner detection.
 
-## Key Features
+## What it demonstrates
 
-* Fun to play with small pen-paper games
-* App will keep alive in tray for quick usage
-* Full screen mode
-  - Write distraction free.
-* Cross platform
-  - Windows, macOS and Linux ready.
+- Independent stateful game components behind one navigation layer.
+- Reusable React event-handling patterns.
+- Client-side routing with React Router.
+- Responsive, game-specific CSS and visual identity.
+- Pure browser gameplay with no backend dependency.
 
-## How To Use
+## Architecture
 
-Just go to the link smallgamehub.netlify.app :)
+```text
+App
+└── GeneralPage
+    ├── TicTacToe
+    ├── RockPaperScissors
+    ├── Hangman
+    └── ConnectFour
+```
 
+## Run locally
 
+```bash
+npm install
+npm start
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+## Validate
+
+```bash
+npm test -- --watchAll=false
+npm run build
+```
+
+![Tic-tac-toe inside Small Game Hub](https://user-images.githubusercontent.com/119132789/222811070-687b042b-ccda-4ee8-9087-db5a860f57a6.png)
+
+## Scope
+
+Small Game Hub is a client-side React project designed around compact implementations of classic games. Scores and sessions are not persisted after a refresh.
